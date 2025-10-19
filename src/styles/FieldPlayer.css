@@ -1,0 +1,240 @@
+.field-player {
+  position: absolute;
+  z-index: 10;
+  transition: opacity 0.2s ease;
+}
+
+.field-player.dragging {
+  opacity: 0.5;
+}
+
+.field-player-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  cursor: move;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+
+.field-player-circle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.player-number {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.field-player-name {
+  position: absolute;
+  top: 55px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.field-player-role {
+  position: absolute;
+  top: 78px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.8);
+  white-space: nowrap;
+}
+
+.field-player-actions {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.field-player:hover .field-player-actions {
+  opacity: 1;
+}
+
+.action-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+}
+
+.edit-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.remove-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.role-selector {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 4px;
+  background-color: rgba(0, 0, 0, 0.9);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  z-index: 100;
+}
+
+.role-selector button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  color: white;
+}
+
+.role-selector button:hover {
+  transform: scale(1.05);
+}
+
+.role-selector button:nth-child(1) {
+  background-color: #FFD700;
+  color: #000;
+}
+
+.role-selector button:nth-child(2) {
+  background-color: #4169E1;
+}
+
+.role-selector button:nth-child(3) {
+  background-color: #32CD32;
+}
+
+.role-selector button:nth-child(4) {
+  background-color: #FF4500;
+}
+
+@media (max-width: 768px) {
+  .field-player-circle {
+    width: 40px;
+    height: 40px;
+    border-width: 2px;
+  }
+  
+  .player-number {
+    font-size: 12px;
+  }
+  
+  .field-player-name {
+    font-size: 10px;
+    top: 45px;
+    padding: 3px 6px;
+  }
+  
+  .field-player-role {
+    font-size: 9px;
+    top: 63px;
+    padding: 2px 4px;
+  }
+
+  .action-btn {
+    width: 20px;
+    height: 20px;
+    font-size: 9px;
+  }
+
+  .role-selector {
+    top: 85px;
+    padding: 6px;
+    gap: 3px;
+  }
+
+  .role-selector button {
+    padding: 5px 10px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .field-player-circle {
+    width: 35px;
+    height: 35px;
+    border-width: 2px;
+  }
+  
+  .player-number {
+    font-size: 11px;
+  }
+  
+  .field-player-name {
+    font-size: 9px;
+    top: 40px;
+    padding: 2px 5px;
+  }
+  
+  .field-player-role {
+    font-size: 8px;
+    top: 56px;
+    padding: 2px 4px;
+  }
+
+  .field-player-actions {
+    top: -8px;
+    right: -8px;
+    gap: 3px;
+  }
+
+  .action-btn {
+    width: 18px;
+    height: 18px;
+    font-size: 8px;
+  }
+
+  .role-selector {
+    top: 75px;
+    padding: 5px;
+    gap: 2px;
+  }
+
+  .role-selector button {
+    padding: 4px 8px;
+    font-size: 9px;
+  }
+}
+

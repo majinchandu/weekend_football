@@ -1,0 +1,304 @@
+.team-config {
+  background: linear-gradient(135deg, #134E5E 0%, #71B280 100%);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+}
+
+.config-header h2 {
+  color: white;
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.config-section {
+  margin-bottom: 20px;
+}
+
+.team-size-info {
+  margin-top: 8px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  text-align: center;
+}
+
+.team-size-info small {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.config-label {
+  display: block;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.config-select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.config-select:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.formations-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.formation-config {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.formation-config h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.player-count-badge {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.player-count-badge span {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.player-count-badge .sufficient {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+}
+
+.player-count-badge .insufficient {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.team1-color {
+  color: #ff6b6b;
+}
+
+.team2-color {
+  color: #4ecdc4;
+}
+
+.apply-button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: white;
+}
+
+.apply-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.apply-button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.team1-btn {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+}
+
+.team1-btn:not(:disabled):hover {
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+}
+
+.team2-btn {
+  background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+  box-shadow: 0 4px 12px rgba(78, 205, 196, 0.3);
+}
+
+.team2-btn:not(:disabled):hover {
+  box-shadow: 0 6px 20px rgba(78, 205, 196, 0.4);
+}
+
+.substitutes-info {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.substitutes-info h3 {
+  color: white;
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.substitutes-info p {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .team-config {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .formations-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .config-header h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .config-label {
+    font-size: 14px;
+  }
+
+  .config-select {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .formation-config {
+    padding: 12px;
+  }
+
+  .formation-config h3 {
+    font-size: 14px;
+  }
+
+  .apply-button {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .substitutes-info {
+    padding: 12px;
+  }
+
+  .substitutes-info h3 {
+    font-size: 14px;
+  }
+
+  .substitutes-info p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-config {
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+
+  .config-header h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .config-label {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .config-select {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .formations-section {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .formation-config {
+    padding: 10px;
+  }
+
+  .formation-config h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .player-count-badge span {
+    padding: 4px 12px;
+    font-size: 11px;
+  }
+
+  .apply-button {
+    padding: 6px;
+    font-size: 12px;
+    margin-top: 8px;
+  }
+
+  .substitutes-info {
+    padding: 10px;
+  }
+
+  .substitutes-info h3 {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .substitutes-info p {
+    font-size: 12px;
+  }
+
+  .team-size-info {
+    padding: 6px;
+  }
+
+  .team-size-info small {
+    font-size: 11px;
+  }
+}
+

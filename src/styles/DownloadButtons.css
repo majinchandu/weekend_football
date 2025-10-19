@@ -1,0 +1,130 @@
+.download-buttons-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin-top: 20px;
+}
+
+.download-buttons-container h3 {
+  color: white;
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.download-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.download-btn {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: white;
+}
+
+.download-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.download-btn:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.image-btn {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.image-btn:not(:disabled):hover {
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.pdf-btn {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  box-shadow: 0 4px 12px rgba(240, 147, 251, 0.3);
+}
+
+.pdf-btn:not(:disabled):hover {
+  box-shadow: 0 6px 20px rgba(240, 147, 251, 0.4);
+}
+
+.download-info {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+  text-align: center;
+  margin: 0;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .download-buttons-container {
+    padding: 15px;
+    margin-top: 15px;
+  }
+
+  .download-buttons-container h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .download-buttons {
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  
+  .download-btn {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  .download-info {
+    font-size: 11px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .download-buttons-container {
+    padding: 12px;
+    margin-top: 12px;
+  }
+
+  .download-buttons-container h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .download-buttons {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .download-btn {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .download-info {
+    font-size: 10px;
+    padding: 6px;
+  }
+}
+

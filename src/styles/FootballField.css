@@ -1,0 +1,313 @@
+.football-field {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.field-container {
+  width: 100%;
+  max-width: 900px;
+  height: 100%;
+  max-height: 1200px;
+  position: relative;
+  background: linear-gradient(to bottom, 
+    #2d5016 0%, 
+    #3a6b1e 25%, 
+    #2d5016 50%, 
+    #3a6b1e 75%, 
+    #2d5016 100%
+  );
+  border: 4px solid #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.field-half {
+  width: 100%;
+  height: 50%;
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+.field-half.drag-over {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.field-half.team1 {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.field-half.team2 {
+  border-top: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.team-label {
+  position: absolute;
+  font-size: 24px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.3);
+  z-index: 1;
+  letter-spacing: 8px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.team1-label {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.team2-label {
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.center-line {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: rgba(255, 255, 255, 0.5);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.center-circle {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.center-spot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.penalty-box {
+  position: absolute;
+  width: 60%;
+  height: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.penalty-box-top {
+  top: 0;
+  border-top: none;
+}
+
+.penalty-box-bottom {
+  bottom: 0;
+  border-bottom: none;
+}
+
+.goal-box {
+  position: absolute;
+  width: 50%;
+  height: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.goal-box-top {
+  top: 0;
+  border-top: none;
+}
+
+.goal-box-bottom {
+  bottom: 0;
+  border-bottom: none;
+}
+
+.goal {
+  position: absolute;
+  width: 40%;
+  height: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.goal-top {
+  top: -8px;
+}
+
+.goal-bottom {
+  bottom: -8px;
+}
+
+/* Corner arcs */
+.field-container::before,
+.field-container::after,
+.field-half.team1::before,
+.field-half.team1::after,
+.field-half.team2::before,
+.field-half.team2::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+/* Team 1 corners */
+.field-half.team1::before {
+  top: -10px;
+  left: -10px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.field-half.team1::after {
+  top: -10px;
+  right: -10px;
+  border-left: none;
+  border-bottom: none;
+}
+
+/* Team 2 corners */
+.field-half.team2::before {
+  bottom: -10px;
+  left: -10px;
+  border-right: none;
+  border-top: none;
+}
+
+.field-half.team2::after {
+  bottom: -10px;
+  right: -10px;
+  border-left: none;
+  border-top: none;
+}
+
+@media (max-width: 768px) {
+  .football-field {
+    padding: 10px;
+  }
+
+  .field-container {
+    max-width: 100%;
+    max-height: 100%;
+    height: 100%;
+  }
+  
+  .team-label {
+    font-size: 14px;
+    letter-spacing: 3px;
+  }
+
+  .center-circle {
+    width: 80px;
+    height: 80px;
+  }
+
+  .center-spot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .penalty-box {
+    width: 70%;
+    height: 22%;
+  }
+
+  .goal-box {
+    width: 55%;
+    height: 38%;
+  }
+
+  .goal {
+    height: 6px;
+  }
+
+  .goal-top {
+    top: -6px;
+  }
+
+  .goal-bottom {
+    bottom: -6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .football-field {
+    padding: 5px;
+  }
+
+  .field-container {
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+  }
+
+  .team-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .center-circle {
+    width: 60px;
+    height: 60px;
+    border-width: 1.5px;
+  }
+
+  .center-spot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .penalty-box {
+    width: 75%;
+    height: 20%;
+    border-width: 1.5px;
+  }
+
+  .goal-box {
+    width: 60%;
+    height: 35%;
+    border-width: 1.5px;
+  }
+
+  .goal {
+    height: 5px;
+    width: 45%;
+  }
+
+  .goal-top {
+    top: -5px;
+  }
+
+  .goal-bottom {
+    bottom: -5px;
+  }
+
+  .field-half.team1::before,
+  .field-half.team1::after,
+  .field-half.team2::before,
+  .field-half.team2::after {
+    width: 15px;
+    height: 15px;
+    border-width: 1.5px;
+  }
+}
+
